@@ -12,7 +12,7 @@ producer = KafkaProducer(
 )
 
 sensor_id = str(uuid.uuid4())[:8]
-topic_name = "dmytro_building_sensors"
+topic_name = "goit_building_sensors"
 
 print(f"Датчик {sensor_id} запущено...")
 
